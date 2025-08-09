@@ -1,4 +1,4 @@
-Book Recommendation System (React + FastAPI + Deep RL Bandit + Supabase)
+## Book Recommendation System (React + FastAPI + Deep RL Bandit + Supabase)
 
 Stack
 - Frontend: React (Vite)
